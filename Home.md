@@ -1,4 +1,4 @@
-**Chapters:**
+> **Chapters**
 
 ### [1. Identity, Security and Compliance concepts](https://github.com/GlennVandenborre/SC-900-Identity-Security-Compliance/wiki/1.-Identity,-Security-and-Compliance-concepts)
 
