@@ -27,4 +27,5 @@ We will look at MS Purview Compliance portal, information protection and governa
 * [Microsoft Entra Admin Portal](https://entra.microsoft.com/#home)
 * [Microsoft Defender Portal](https://security.microsoft.com/homepage?tid=61164a68-8d44-4cc7-9f02-bd00c9f9ce44)
 * [Microsoft Purview Compliance Portal](https://compliance.microsoft.com/homepage?tid=61164a68-8d44-4cc7-9f02-bd00c9f9ce44)
+* [Microsoft Priva Portal](https://purview.microsoft.com/priva/home?tid=61164a68-8d44-4cc7-9f02-bd00c9f9ce44)
 
